@@ -7,4 +7,4 @@ date: 2013-09-09
 link: https://github.com/davidpaulsson/horunge.js
 ---
 
-Open source NPM package. Horunge is used to easily prevent typographic orphans.
+A single word stranded on the last line of a paragraph can make an otherwise well-set page look awkward. I wrote horunge.js, an open-source JavaScript package, to keep those last two words together.

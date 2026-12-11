@@ -6,4 +6,4 @@ stack: Electron
 date: 2022-02-01
 ---
 
-Native desktop app. Hem Wallpaper sits as a menubar/taskbar for MacOS, Windows, or Linux, and allows users to set their desktop wallpaper to a random Hem lifestyle photo.
+Hem Wallpaper lets you set your desktop background to a randomly chosen photograph from Hem’s collection. I worked on the Electron app that put that option in the menu bar or taskbar on macOS, Windows and Linux.

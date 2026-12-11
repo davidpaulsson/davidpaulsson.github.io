@@ -7,4 +7,4 @@ date: 2014-01-01
 link: https://www.fotbollskanalen.se/
 ---
 
-Fotbollskanalen.se is a website that belongs to the TV4 Group and that concentrates only on the world's most popular sport; soccer.
+Fotbollskanalen is TV4’s site devoted entirely to football. At Valtech, I worked on the front end of its Optimizely site using HTML, CSS and jQuery.

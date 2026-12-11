@@ -7,4 +7,4 @@ date: 2022-01-01
 link: https://github.com/davidpaulsson/gatsby-source-airtable-next
 ---
 
-Open source Gatsby Airtable source plugin, built for modern Gatsby sites.
+This open-source plugin lets Gatsby sites use Airtable as a content source. I wrote the TypeScript integration that makes records from a base available to query when Gatsby builds the site.

@@ -7,4 +7,4 @@ date: 2020-01-01
 link: https://www.pamelabellafesta.se/
 ---
 
-Pamela Bellafesta is a well-known stylist who predominantly works with both Swedish and international leading fashion magazines, as well as television. She is represented by the agency Agent Bauer who is specialized in advertising and editorial work. Designed by [Niklas Rosén](https://niklasrosen.se/) and brand identity [Per Jörnlöv](https://www.instagram.com/perjornlov/).
+Pamela Bellafesta styles fashion shoots for Swedish and international magazines and works in television. I worked on her portfolio in Gatsby and WordPress, with site design by [Niklas Rosén](https://niklasrosen.se/) and a visual identity by [Per Jörnlöv](https://www.instagram.com/perjornlov/).

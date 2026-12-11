@@ -7,4 +7,4 @@ date: 2019-10-01
 link:
 ---
 
-A family "how the heck does e-commerce work?" webshop together with my wife. We sold details for your plants, cuttings and leaves in order to learn about selling online, and everything that comes with that.
+House of Paulsson began with a question my wife and I wanted to answer. How the heck does e-commerce work? We opened a WooCommerce shop for plant accessories and learned what selling online involved by running it ourselves.

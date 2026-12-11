@@ -126,7 +126,7 @@ const Input = () => {
 
       <Section
         title="Education"
-        columnHeaders={['Years', 'School', 'Degree']}
+        columnHeaders={['Years', 'School', 'Field of study']}
         columnData={education.edges.map(
           ({
             node: {

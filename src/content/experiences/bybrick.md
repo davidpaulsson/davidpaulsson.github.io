@@ -4,7 +4,7 @@ end: 2013
 company: byBrick
 link: https://bybrick.se/
 role: Digital Designer
-responsibilities: UX, UI, IA, print design, brand strategies, social media.
+responsibilities: Web and print design, front-end development and strategy
 ---
 
-byBrick wants to drive positive change through design, innovation, and digitalization. I worked as a digital designer with web design, front-end development, and strategy for social media for customers like [ABB](https://abb.com/), [GE Healthcare](https://www.gehealthcare.se/) and [Atlas Copco](https://www.atlascopco.com/sv-se).
+byBrick brings design, technology and strategy together to help clients develop digital products and shape how their brands communicate. My work ranged from information architecture and interface design to brand and social media strategy. Clients included [ABB](https://abb.com/), [GE Healthcare](https://www.gehealthcare.se/) and [Atlas Copco](https://www.atlascopco.com/sv-se).

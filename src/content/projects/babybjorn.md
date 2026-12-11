@@ -2,9 +2,9 @@
 name: babybjorn.com
 agency: BabyBjörn
 type: E-commerce
-stack: Gatsby (React), Commercetools, Storyblok, Klevu, Azure, Adyen
+stack: Gatsby (React), commercetools, Storyblok, Klevu, Azure, Adyen
 date: 2025-01-01
 link: https://babybjorn.com/
 ---
 
-At BabyBjörn, our agile Tech team in Stockholm drives the innovation and scalability of our e-commerce platform, delivering tailored solutions for regional needs like payment and shipping. By fostering collaboration, knowledge sharing, and continuous improvement, we ensure a seamless, customer-first experience that supports our global organization and keeps BabyBjörn at the forefront of e-commerce excellence.
+BabyBjörn’s online stores serve families across several markets, each with its own payment and shipping options. I work on the shared e-commerce platform with our team in Stockholm, writing code and helping guide the technical decisions behind the stores.

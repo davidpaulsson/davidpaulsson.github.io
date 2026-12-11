@@ -6,4 +6,4 @@ stack: Gatsby (React)
 date: 2016-10-14
 ---
 
-Website for Vietnamese restaurant chain Sen Street Kitchen.
+Sen Street Kitchen is a restaurant chain specializing in Vietnamese food. I worked on the chain’s website using Gatsby and React.

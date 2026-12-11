@@ -7,4 +7,4 @@ date: 2019-01-01
 link: https://niklasrosen.se/
 ---
 
-Freelance designer based in Sweden, working globally (remotely), and creating meaningful and purpose driven experiences for screens.
+Niklas Rosén is a freelance designer based in Sweden who designs for screens and works with clients around the world. I worked on his Gatsby portfolio, where he could show that work.

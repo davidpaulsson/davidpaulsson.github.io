@@ -3,8 +3,8 @@ start: 2020
 end: 2022
 company: Hem
 link: https://hem.com/
-role: Senior front-end Developer
-responsibilities: E-commerce and internal tools
+role: Senior Front-End Developer
+responsibilities: Storefront development and internal tools
 ---
 
-Hem is a Stockholm-based independent design brand creating a new generation of furniture, accessories and lighting. Imaginative designs of obsessive quality. I'm resposible for the user-experience and development of hem.com.
+Hem is a Stockholm-based independent design brand creating a new generation of furniture, accessories and lighting. I was responsible for the shopping experience on hem.com. I also worked on the company’s internal tools.

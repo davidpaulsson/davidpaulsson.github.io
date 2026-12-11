@@ -4,7 +4,7 @@ end: 2011
 company: Time Will Tell
 link: https://www.behance.net/timewilltell
 role: Co-founder & Developer
-responsibilities: '—'
+responsibilities: Web development and print design
 ---
 
-Myself and designer/artist Tommy Isacsson developed and designed web sites and print material for some of Swedens leading music acts such as Looptroop Rockers, Promoe, Timbuktu, Ison & Fille, and others.
+Time Will Tell was a design and development studio for Swedish music acts. I co-founded it with designer and artist Tommy Isacsson. Together we made websites and print materials for Looptroop Rockers, Promoe, Timbuktu and Ison & Fille.

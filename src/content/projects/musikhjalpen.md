@@ -7,4 +7,4 @@ date: 2014-01-01
 link: https://musikhjalpen.se
 ---
 
-Developed the existing version of Musikhjälpen's collection box. Shake your phone to make the collection box rattle!
+Musikhjälpen’s digital collection box borrowed a detail from the real thing. Shaking your phone made it rattle. At Valtech, I developed the web version of the collection box for the campaign.

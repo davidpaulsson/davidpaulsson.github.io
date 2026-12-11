@@ -7,4 +7,4 @@ date: 2019-01-01
 link: https://www.oppioo.com/
 ---
 
-A startup on a mission to create a digital platform for cancer patients during and after treatment to help increase wellbeing and speed up their recovery. Design by [Niklas Rosén](https://niklasrosen.se/).
+Oppioo set out to support people living with cancer during and after treatment through a digital platform. I worked on the startup’s website in Gatsby, building on designs by [Niklas Rosén](https://niklasrosen.se/).

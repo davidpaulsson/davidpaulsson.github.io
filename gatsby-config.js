@@ -1,7 +1,7 @@
 module.exports = {
   siteMetadata: {
     title: `David Paulsson`,
-    description: `I am a developer based in Stockholm, Sweden. Put the user first. Sweat the little details. Fight for good UX.`,
+    description: `Engineering Manager at BabyBjörn, based in Stockholm, Sweden. Put the user first. Sweat the little details. Fight for good UX.`,
     email: `david@davidpaulsson.se`,
     author: `davidpaulsson`,
   },

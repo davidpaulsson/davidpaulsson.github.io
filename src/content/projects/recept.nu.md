@@ -7,4 +7,4 @@ date: 2014-01-01
 link: https://recept.nu/
 ---
 
-One of Sweden's largest food sites with about 1.7 million visits per week. Recept.nu re-branded into Köket.se in 2016. I implemented many client facing components and pages, some still in-use on [koket.se](https://www.koket.se/) today.
+Recept.nu was one of Sweden’s largest food sites, with around 1.7 million visits a week at the time. I built pages and front-end components for the recipe site before it became [Köket.se](https://www.koket.se/) in 2016.
